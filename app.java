@@ -1,6 +1,6 @@
 public class Main {
 	public static void main(String[] args) {
-		System.out.println("Hi, Hello to everyone")
+		System.out.println("Hi, Hello to everyone");
 
 	}
 }
